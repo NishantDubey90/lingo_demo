@@ -1,17 +1,16 @@
-name: Lingo.dev Localization
+name: Lingo.dev i18n
 
 on:
   push:
     branches: ["main"]
 
 jobs:
-  translate:
+  i18n:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Run Lingo.dev
-        uses: lingo-dev/lingo-action@v1
+      - name: Run Lingo.dev Translation
+        uses: lingodotdev/lingo.dev@main
         with:
-          command: i18n
-          api-key: ${{ secrets.LINGO_API_KEY }}
+          api-key: ${{ secrets.LINGODOTDEV_API_KEY }}
