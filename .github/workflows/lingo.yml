@@ -1,0 +1,16 @@
+name: Lingo.dev Localization
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run Lingo.dev
+        uses: lingo-dev/action@v1
+        with:
+          command: i18n
