@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run Lingo.dev
-        uses: lingo-dev/action@v1
+        uses: lingo-dev/lingo-action@v1
         with:
           command: i18n
-          api-key: ${{ api_bwqi0z9rr3zusz2wswkmbycc}}
+          api-key: ${{ secrets.LINGO_API_KEY }}
